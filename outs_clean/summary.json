@@ -1,0 +1,44 @@
+{
+ "s100_cast_warm": {
+  "counts": {
+   "orange": 8,
+   "apple (red)": 1
+  },
+  "needs_review": 8,
+  "ms": 312.11
+ },
+ "s102_orig": {
+  "counts": {
+   "apple (yellow)": 2,
+   "apple (green)": 3,
+   "orange": 4
+  },
+  "needs_review": 0,
+  "ms": 127.05
+ },
+ "s103_cctv": {
+  "counts": {
+   "apple (red)": 4,
+   "orange": 5
+  },
+  "needs_review": 0,
+  "ms": 121.17
+ },
+ "s104_badlight": {
+  "counts": {
+   "apple (red)": 2,
+   "orange": 4,
+   "apple (green)": 2
+  },
+  "needs_review": 4,
+  "ms": 110.56
+ },
+ "s106_shadow": {
+  "counts": {
+   "apple (green)": 5,
+   "orange": 5
+  },
+  "needs_review": 5,
+  "ms": 110.52
+ }
+}

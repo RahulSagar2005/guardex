@@ -1,0 +1,55 @@
+{
+ "headline": {
+  "apple": {
+   "precision": 0.9698046181172292,
+   "recall": 0.9333333333333333,
+   "tp": 546,
+   "fp": 17,
+   "fn": 39,
+   "count_mae": 0.18461538461538463
+  },
+  "bottle": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "tp": 0,
+   "fp": 7,
+   "fn": 0,
+   "count_mae": 7.0
+  },
+  "carton": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "tp": 0,
+   "fp": 6,
+   "fn": 0,
+   "count_mae": 3.0
+  },
+  "orange": {
+   "precision": 0.9653979238754326,
+   "recall": 0.9538461538461539,
+   "tp": 558,
+   "fp": 20,
+   "fn": 27,
+   "count_mae": 0.34615384615384615
+  },
+  "type-A": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "tp": 0,
+   "fp": 1,
+   "fn": 0,
+   "count_mae": 1.0
+  },
+  "ALL": {
+   "precision": 0.9558441558441558,
+   "recall": 0.9435897435897436,
+   "tp": 1104,
+   "fp": 51,
+   "fn": 66,
+   "count_mae": 0.6384615384615384
+  },
+  "_exact": 0.7923076923076923,
+  "_n": 130
+ },
+ "n_images": 156
+}

@@ -1,0 +1,6 @@
+# Pinned to the versions this project was built and measured with (Python 3.10+; CPU only, no GPU, no model downloads)
+numpy==2.5.4
+scipy==1.18.1
+opencv-python-headless==5.0.0.93
+scikit-image==0.26.0
+PyYAML==6.0.3

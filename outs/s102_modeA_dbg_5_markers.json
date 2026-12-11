@@ -1,0 +1,29 @@
+{
+ "image_size": [
+  640,
+  360
+ ],
+ "instances": [],
+ "counts": {},
+ "needs_review": 0,
+ "warnings": [
+  "no objects found"
+ ],
+ "info": {
+  "split": {
+   "r_ref": 0.0,
+   "a_ref": 0.0,
+   "n_cc": 9,
+   "splits": 0
+  },
+  "rejected_by_size": 0,
+  "fg_thr": 0.3
+ },
+ "timing_ms": {
+  "total": 40.06,
+  "resize": 0.01,
+  "normalise": 16.95,
+  "segment": 20.11,
+  "split": 2.43
+ }
+}

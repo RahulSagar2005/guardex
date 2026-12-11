@@ -1,0 +1,159 @@
+{
+ "hard_cases": {
+  "counts": {
+   "orange": 18,
+   "apple (green)": 13,
+   "carton": 2
+  },
+  "needs_review": 31,
+  "ms": 251.48
+ },
+ "pipeline_stages": {
+  "counts": {
+   "bottle": 4,
+   "apple (yellow)": 5,
+   "apple (green)": 7,
+   "type-A": 9
+  },
+  "needs_review": 4,
+  "ms": 136.25
+ },
+ "s100_cast_warm": {
+  "counts": {
+   "orange": 8,
+   "apple (red)": 1
+  },
+  "needs_review": 8,
+  "ms": 105.71
+ },
+ "s100_cast_warm_out": {
+  "counts": {
+   "type-A": 5,
+   "type-B": 4,
+   "type-C": 1
+  },
+  "needs_review": 1,
+  "ms": 121.05
+ },
+ "s102_modeA": {
+  "counts": {
+   "type-B": 2,
+   "type-A": 3,
+   "orange": 3
+  },
+  "needs_review": 1,
+  "ms": 115.97
+ },
+ "s102_modeA_dbg_1_normalised": {
+  "counts": {
+   "apple (yellow)": 2,
+   "apple (green)": 3,
+   "orange": 4
+  },
+  "needs_review": 0,
+  "ms": 104.11
+ },
+ "s102_modeA_dbg_2_bg_distance": {
+  "counts": {
+   "apple (red)": 8,
+   "bottle": 1
+  },
+  "needs_review": 2,
+  "ms": 139.43
+ },
+ "s102_modeA_dbg_3_foreground_mask": {
+  "counts": {
+   "type-A": 9
+  },
+  "needs_review": 0,
+  "ms": 101.21
+ },
+ "s102_modeA_dbg_4_dist_transform": {
+  "counts": {
+   "apple (green)": 9
+  },
+  "needs_review": 0,
+  "ms": 104.04
+ },
+ "s102_modeA_dbg_5_markers": {
+  "counts": {},
+  "needs_review": 0,
+  "ms": 40.06
+ },
+ "s102_modeA_dbg_6_watershed": {
+  "counts": {
+   "apple (green)": 9
+  },
+  "needs_review": 0,
+  "ms": 102.58
+ },
+ "s102_modeB": {
+  "counts": {
+   "carton": 4,
+   "orange": 4
+  },
+  "needs_review": 0,
+  "ms": 111.4
+ },
+ "s102_orig": {
+  "counts": {
+   "apple (yellow)": 2,
+   "apple (green)": 3,
+   "orange": 4
+  },
+  "needs_review": 0,
+  "ms": 106.39
+ },
+ "s103_cctv": {
+  "counts": {
+   "apple (red)": 4,
+   "orange": 5
+  },
+  "needs_review": 0,
+  "ms": 97.57
+ },
+ "s103_cctv_out": {
+  "counts": {
+   "orange": 9,
+   "bottle": 2
+  },
+  "needs_review": 9,
+  "ms": 114.9
+ },
+ "s104_badlight": {
+  "counts": {
+   "apple (red)": 2,
+   "orange": 4,
+   "apple (green)": 2
+  },
+  "needs_review": 4,
+  "ms": 106.6
+ },
+ "s104_badlight_out": {
+  "counts": {
+   "type-B": 2,
+   "type-C": 2,
+   "type-A": 2,
+   "apple (green)": 1
+  },
+  "needs_review": 0,
+  "ms": 109.83
+ },
+ "s106_shadow": {
+  "counts": {
+   "apple (green)": 5,
+   "orange": 5
+  },
+  "needs_review": 5,
+  "ms": 99.53
+ },
+ "s106_shadow_out": {
+  "counts": {
+   "type-B": 5,
+   "type-A": 5,
+   "bottle": 2
+  },
+  "needs_review": 1,
+  "ms": 117.54
+ }
+}
